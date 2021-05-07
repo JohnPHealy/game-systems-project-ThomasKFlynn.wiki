@@ -8,10 +8,11 @@ The story is very straight forward. A small community moved across the Mississip
 
 ## **Controls**
 * Player Movement controlled with - WASD
+* Talk - F
 * Pause Menu - Escape
 
 ## **Initial Planning and Sketches**
-Link
+https://imgur.com/a/rAqlDuA
 
 ## **Play-testing**
 
@@ -21,6 +22,10 @@ A play-testing session was held by myself with some of my peers to see how I cou
 * It was difficult to know what was a clue or not a clue. (Addressed by adding a clue UI element and a highlighted blue outline to clue items)
 * The NPCs do not add to the atmosphere. (Addressed by giving each NPC a unique animation)
 * "I got lost and didn't really know what I was investigating. (Addressed by adding a dynamic home screen which sets the tone for the game and the injured Sheriff character to give orders to the player as their first interaction).
+* Some good feedback included the minimalistic user interface which allowed players to be more immersed. The sound track being a good choice and the overall western setting to be enjoyable.
+
+## **Itch.io**
+https://thomaskflynn.itch.io/bounty-hunter
 
 
 ## **References**
