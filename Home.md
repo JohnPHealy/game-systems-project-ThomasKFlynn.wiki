@@ -1,27 +1,29 @@
-**Welcome to my Single Screen Game Wiki!**
+**Welcome to my Bounty Hunter Game Wiki!**
 
-Single screen games are most commonly found in arcades. Players usually understand the entire map very quickly in these single screen games and the enjoyment then comes from mastering the controls. With my single screen game I wanted to see how much of an adventure I could fit on one screen! This would hopefully keep the player engaged for longer periods of time. To do this, I first made the camera zoom far out. Then I implemented a magnifying glass type effect on the mouse position which the player would have to use to inspect what was coming up next. The player would use this magnifying glass to keep track of the player, and explore what is coming up next. There are even some teleportation spots the character must go through which forces the player to use the magnifying glass to relocate their character in-game to continue. Having to take control of the character with button presses on the keyboard, and follow along with the mouse is also reminiscent of button plus joystick controls of the arcade games which inspired this design.
+My Bounty Hunter game aims to immerse the player in the wild wild west and what its like to be a Deputy Sheriff on duty in a new town trying to figure out which member of the community has gone violent! This can be achieved by interacting with each of the towns folk. Listen to each of there stories very closely to figure out who did it. Each story will point you in the direction of a clue. Collecting all of these clues will grant you the victory you're looking for.
 
 ## **Story and Level Design**
 
-The story is a simple one. It follows a young King on his adventure to recapture his lost treasure, but first he must conquer the infested dungeons below his land to get there. This is all portrayed through the level design. Beginning in the bright forest, the player is introduced to all of the difficulties they will face; physical obstacles (jumping tutorial), lava (environmental hazards tutorial, and patrolling enemies (enemy tutorial). After making it past each of these individually, the player is teleported to the depths of the underground dungeons where to must conquer all of these dangers to reach their treasure. The player is temporarily teleported back to the forest level to unlock a door to the next portal. This is to reinforce the player is progressing.
+The story is very straight forward. A small community moved across the Mississippi River to their newly built town, eager to live a happy new life. Unfortunately one member goes rogue and attacks Saloon Sally in the middle of the night. The entire level is the new town they have moved into with the main building being the Saloon. The towns folk are spread out around the town center to encourage the player to explore the entire town.
 
-### **Level Design Sketches**
-https://imgur.com/a/JAU87fR
+## **Controls**
+* Player Movement controlled with - WASD
+* Pause Menu - Escape
+
+## **Initial Planning and Sketches**
+Link
 
 ## **Play-testing**
 
 A play-testing session was held by myself with some of my peers to see how I could improve the game. Important notes which came from this were;
-* Bug fixes - A bug where the player would fall through the ground on respawn. A bug where some platforms would kill the player when they shouldn't (fixed by moving bugged platforms to the intended platform tile layer). A bug where the player wouldn't die when colliding with an enemy (fixed by ensuring all enemies had the Enemy tag and ensuring Enemy was spelled correctly in code). 
-* Add more sound effects
-* It was difficult to know if I was progressing in the right directions. (Addressed by adding additional forest level door to indicate progression)
-* The music stops after a while. (addressed by ensuring the music was looping)
+* Bug fixes - A bug where the player would fall through the floor in certain areas of the level (fixed with improved collision detection with a ground check on the player). A bug where some NPCs would repeat other NPCs dialogue (fixed by clearing dialogue on DialogueNextSentence function). A bug where the player couldn't pick up one of the clues (This happened due to the collision detection not occurring due to poor placement of the clue near other objects which obstructed their collider). A bug where NPCs would fall half way through the ground when animating (fixed by changing the animation rig to Humanoid and baking poses).
+* Add more satisfying end. The initial ending to the game was a static victory screen. A new dynamic victory experience was added.
+* It was difficult to know what was a clue or not a clue. (Addressed by adding a clue UI element and a highlighted blue outline to clue items)
+* The NPCs do not add to the atmosphere. (Addressed by giving each NPC a unique animation)
+* "I got lost and didn't really know what I was investigating. (Addressed by adding a dynamic home screen which sets the tone for the game and the injured Sheriff character to give orders to the player as their first interaction).
 
-## **Controls**
-* Player Movement controlled with - WASD
-* Player Jump - Space
 
 ## **References**
-1. All game assets were collected from Open Game Art - https://opengameart.org/
+1. All 3D Level and NPC assets were purchased from the Unity store with a single entity license. (https://assetstore.unity.com/packages/3d/environments/historic/polygon-western-low-poly-3d-art-by-synty-112212?aid=1100l355n&gclid=Cj0KCQjwytOEBhD5ARIsANnRjVhEJjBtlcdEqXfw95pgaPZKM9jXLztDaOj8zyAVm2ilOb623Xd4l8IaAvlbEALw_wcB&pubref=UnityAssets%2ADynNew08%2A1723478829%2A67594162255%2A336277500151%2Ag%2A%2A%2Ab%2Ac%2Agclid%3DCj0KCQjwytOEBhD5ARIsANnRjVhEJjBtlcdEqXfw95pgaPZKM9jXLztDaOj8zyAVm2ilOb623Xd4l8IaAvlbEALw_wcB&utm_source=aff)
+
 2. All Sound effects were collected from Envato Elements - https://elements.envato.com/
-3. Magnifying Glass code was heavily taken from sample code found here - https://www.theappguruz.com/blog/magnify-glass-effect-in-unity
